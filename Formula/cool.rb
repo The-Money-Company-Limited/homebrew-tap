@@ -2,28 +2,28 @@
 class Cool < Formula
   desc "Create, publish, and manage Cool Computers from your terminal"
   homepage "https://www.cool.computer"
-  version "0.10.6773"
+  version "0.10.6801"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://www.cool.computer/cli/releases/0.10.6773/coolcomputer-0.10.6773-darwin-arm64.zip"
-      sha256 "ff90633f7ae42e2fd9fd445924473d3a2feec56ed9007123eb1229caa173aa85"
+      url "https://www.cool.computer/cli/releases/0.10.6801/coolcomputer-0.10.6801-darwin-arm64.zip"
+      sha256 "be44bd8fbd9acb3a305c5a9fcaf99bf4637c0d0697c6fd5801cba149f2530893"
     end
     on_intel do
-      url "https://www.cool.computer/cli/releases/0.10.6773/coolcomputer-0.10.6773-darwin-x64.zip"
-      sha256 "b472c77420ba512438f46432f00978309961877ff5cc07273a88f5f9f86c7261"
+      url "https://www.cool.computer/cli/releases/0.10.6801/coolcomputer-0.10.6801-darwin-x64.zip"
+      sha256 "400ecfef03486ce74ad9826f01a1178cf5c32699c80e804a951344c4ecd65dc9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://www.cool.computer/cli/releases/0.10.6773/coolcomputer-0.10.6773-linux-arm64.tar.gz"
-      sha256 "eb9f98a2204d0bb30380b93edd4a826ea371682cf2e1ff30e95bf410a44c7d34"
+      url "https://www.cool.computer/cli/releases/0.10.6801/coolcomputer-0.10.6801-linux-arm64.tar.gz"
+      sha256 "76d9ff3058a7594d2eff3736b14897eb24da4c44ad285723c294b166bc9ab0b6"
     end
     on_intel do
-      url "https://www.cool.computer/cli/releases/0.10.6773/coolcomputer-0.10.6773-linux-x64.tar.gz"
-      sha256 "6ebe8f97711260bd4b4aacdf8f63d293f77a7fce90bef5a0a2e66190abc7e514"
+      url "https://www.cool.computer/cli/releases/0.10.6801/coolcomputer-0.10.6801-linux-x64.tar.gz"
+      sha256 "ca1f5350b94b2e9270e4a18e4bac426ba42ce688e8c2e226f5aa331a52d1dbf1"
     end
   end
 
